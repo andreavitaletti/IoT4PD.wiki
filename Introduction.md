@@ -1,29 +1,22 @@
-# Preliminaries
-
-[Iot for Product Designer Blog](http://iot4pd.blogspot.it/) 
-
-## [What is the IoT](https://youtu.be/wL34vK-On3o)
+# [What is the IoT](https://youtu.be/wL34vK-On3o)
 
 [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/wL34vK-On3o/0.jpg)](https://www.youtube.com/watch?v=wL34vK-On3o)
 
-## [How it works](https://youtu.be/uEsKZGOxNKw)
+# [How it works](https://youtu.be/uEsKZGOxNKw)
 
 [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/uEsKZGOxNKw/0.jpg)](https://www.youtube.com/watch?v=uEsKZGOxNKw)
 
 
-## [A nice example](https://youtu.be/QSIPNhOiMoE)
+# [A nice example](https://youtu.be/QSIPNhOiMoE)
 
 [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/QSIPNhOiMoE/0.jpg)](https://www.youtube.com/watch?v=QSIPNhOiMoE)
 
 
-
-## [Iot Landscape 2016](http://mattturck.com/2016/03/28/2016-iot-landscape/) 
+# [Iot Landscape 2016](http://mattturck.com/2016/03/28/2016-iot-landscape/) 
 
 ![](./assets/Internet-of-Things-2016.png) 
 
-#Introduction
-
-## Smart Object
+# Smart Object
 
 A smart object is an object capable to sense data from the environment, elaborate and take decision on the acquired data, and finally to act into th environment by suitable actuator.
 
@@ -120,7 +113,7 @@ void loop() {
 ```	
 ![Arduino Act](./assets/arduino_act.png  "Arduino Act")
 
-## Even Smarter
+# Even Smarter
 
 The slogan at [NEST](https://nest.com/) website says
 
@@ -132,20 +125,20 @@ The ability of learning allow us to implement a smarter object capable to answer
 
 >Switch on the heater when I feel cold.
 
-## IoT: Connected Smart Objects
+# IoT: Connected Smart Objects
 
 >Switch on the heater when I feel cold and pollution in Rome is less than ...
 
 ![Iot](./assets/NEST3.png  "Iot")
 
-## Measuring is necessary to understand 
+# Measuring is necessary to understand 
 
 "When you can measure what you are speaking about and express it in numbers, you know something about it."Lord Kelvin, speaking to the Institution of Civil Engineers, May 3, 1883
 
 ![](./assets/kelvin.jpg) 
 
 
-## A short digression on learning
+# A short digression on learning
 
 ![](./assets/machinelearning.jpg) 
 
