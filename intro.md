@@ -19,11 +19,7 @@
 
 ## [Iot Landscape 2016](http://mattturck.com/2016/03/28/2016-iot-landscape/) 
 
-![](https://github.com/andreavitaletti/IoT4PD/tree/master/assets/Internet-of-Things-2016.png) 
-
-
-![](https://github.com/andreavitaletti/IoT4PD/blob/master/assets/HTTPrequest.jpg)
-
+![](../blob/master/assets/Internet-of-Things-2016.png) 
 
 #Introduction
 
