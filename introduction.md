@@ -21,8 +21,6 @@
 
 ![](./assets/Internet-of-Things-2016.png) 
 
-#Introduction
-
 ## Smart Object
 
 A smart object is an object capable to sense data from the environment, elaborate and take decision on the acquired data, and finally to act into th environment by suitable actuator.
