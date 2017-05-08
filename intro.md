@@ -19,7 +19,7 @@
 
 ## [Iot Landscape 2016](http://mattturck.com/2016/03/28/2016-iot-landscape/) 
 
-![](../blob/master/assets/Internet-of-Things-2016.png) 
+![](./assets/Internet-of-Things-2016.png) 
 
 #Introduction
 
@@ -27,7 +27,7 @@
 
 A smart object is an object capable to sense data from the environment, elaborate and take decision on the acquired data, and finally to act into th environment by suitable actuator.
 
-![Smart Object](/assets/NEST1.png  "Smart Object")
+![Smart Object](./assets/NEST1.png  "Smart Object")
 
 In this example the smart thermostat [NEST](https://nest.com/). A very basic intelligence into the thermostat could be 
 
@@ -63,7 +63,7 @@ void loop() {
 ```
 
 	
-![Arduino Sense](/assets/arduino_sense.png  "Arduino Sense")
+![Arduino Sense](./assets/arduino_sense.png  "Arduino Sense")
 
 ### Think
 > Switch on the heater when the temperature is below 15 degree
@@ -118,7 +118,7 @@ void loop() {
 	  delay(2);
 	}
 ```	
-![Arduino Act](/assets/arduino_act.png  "Arduino Act")
+![Arduino Act](./assets/arduino_act.png  "Arduino Act")
 
 ## Even Smarter
 
@@ -126,7 +126,7 @@ The slogan at [NEST](https://nest.com/) website says
 
 >Meet the 3rd gen Nest Learning Thermostat
 
-![Smarter Object](/assets/NEST2.png  "Smarter Object")
+![Smarter Object](./assets/NEST2.png  "Smarter Object")
 
 The ability of learning allow us to implement a smarter object capable to answer to questions like
 
@@ -136,13 +136,13 @@ The ability of learning allow us to implement a smarter object capable to answer
 
 >Switch on the heater when I feel cold and pollution in Rome is less than ...
 
-![Iot](/assets/NEST3.png  "Iot")
+![Iot](./assets/NEST3.png  "Iot")
 
 ## Measuring is necessary to understand 
 
 "When you can measure what you are speaking about and express it in numbers, you know something about it."Lord Kelvin, speaking to the Institution of Civil Engineers, May 3, 1883
 
-![](/assets/kelvin.jpg) 
+![](./assets/kelvin.jpg) 
 
 
 ## A short digression on learning
