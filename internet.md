@@ -28,6 +28,12 @@ Whereas the IP protocol deals only with packets, TCP enables two hosts to establ
 
 Each resource over the Internet is identified by a Unique Address
 
+![TCP](./assets/addressing.png)
+
+![TCP](./assets/URL.png)
+
+
+
 [151.100.101.85](http://151.100.101.85/) 
 
 [www.uniroma1.it](http://www.uniroma1.it) 
