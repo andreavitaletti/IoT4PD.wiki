@@ -22,6 +22,8 @@ IP is connectionless, namely each message is divided into packets. Each packet i
 
 Whereas the IP protocol deals only with packets, TCP enables two hosts to establish a connection and exchange streams of data. TCP guarantees delivery of data and also guarantees that packets will be delivered in the same order in which they were sent.
 
+![TCP](./assets/tcp.jpg)
+
 ## Addressing
 
 Each resource over the Internet is identified by a Unique Address
