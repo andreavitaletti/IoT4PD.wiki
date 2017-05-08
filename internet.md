@@ -2,7 +2,7 @@
 
 Well, to understand the Internet of Things, we have to understand the Internet.
 
-![graph](/assets/Internet_map.png  "graph")
+![graph](./assets/Internet_map.png  "graph")
 
 The [Internet](https://en.wikipedia.org/wiki/Internet) is the global system of interconnected computer networks that use the Internet protocol suite (TCP/IP) to link devices worldwide. 
 
@@ -16,7 +16,7 @@ IP specifies the format of packets, also called datagrams, and the addressing sc
 
 IP is connectionless, namely each message is divided into packets. Each packet includes complete addressing information. The packets are routed individually, sometimes resulting in different paths and out-of-order delivery. Each packet is labeled with a destination address, source address, and port numbers.
 
-![graph](/assets/Packet_Switching.gif  "graph")
+![graph](./assets/Packet_Switching.gif  "graph")
 
 ### Transmission Control Protocol 
 
