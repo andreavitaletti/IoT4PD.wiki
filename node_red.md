@@ -59,7 +59,7 @@ From the terminal
 
 From the terminal 
 1. stop noder-red with ```control+c```
-2. ```cd ./~node-red```
+2. ```cd ~/.node-red```
 3. edit settings.js ```nano settings.js```
 4. find the line 
 ```
@@ -74,7 +74,7 @@ functionGlobalContext: {
 },
 ```
 5. save the change ```CTRL+o``` and exit ```CTRL+x```
-6. ```cd ./~node-red/node-modules```
+6. ```cd ~/.node-red/node-modules```
 7. ```npm install simple-statistics```
 8. start node red with ```node-red```
 
