@@ -43,9 +43,9 @@ The message flows over the link (wire) connecting the inject blue node with the 
 </html>
 
 ```
-![Smart Object](/assets/NR_POST_FORM.png  "Basic Node Red Flow")
-![Smart Object](/assets/NR_POST_PARAM.png  "Basic Node Red Flow")
-![Smart Object](/assets/NR_POST_PARAM_RESULT.png  "Basic Node Red Flow")
+![Smart Object](./assets/NR_POST_FORM.png  "Basic Node Red Flow")
+![Smart Object](./assets/NR_POST_PARAM.png  "Basic Node Red Flow")
+![Smart Object](./assets/NR_POST_PARAM_RESULT.png  "Basic Node Red Flow")
 
 ## Install [node-red-dashboard](http://flows.nodered.org/node/node-red-dashboard)
 
