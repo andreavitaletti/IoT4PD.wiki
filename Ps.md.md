@@ -11,3 +11,5 @@ For the sake of simplicity, we will use [dweet.io](https://dweet.io/).
 > If your product, device, machine, gadget or thing can connect to the Internet, it can use dweet.io to easily publish and subscribe to data.
 
 ![](./assets/ps.png)
+
+In this example, the topic is identified by the thing name _siamoinclasse_ and the message.payload (i.e. a timestamp) is published. The dweet.io input node is notified and write the message on the debug. 
