@@ -5,3 +5,9 @@
 Notice that this implies that communications are asynchronous. While in client-server mechanism the clients starts the request and waits for the answer from the server. In publish-subscribe, once the publisher publishes a content, it can proceed with other activities. Similarly the subscriber is notified when a new content it has subscribed to is available without having to wait for this event. 
 
 We will only consider **topic-based** P/S systems. In this context, the publisher, publishes a couple **(topic,message)** as an example **(temperature,32 degree)**. All the subscribers to the topic temperature will be eventually notified when a new message of that topic is published (i.e. they will receive the message _32 degree_)
+
+For the sake of simplicity, we will use [dweet.io](https://dweet.io/). 
+
+> If your product, device, machine, gadget or thing can connect to the Internet, it can use dweet.io to easily publish and subscribe to data.
+
+![](./assets/ps.png)
