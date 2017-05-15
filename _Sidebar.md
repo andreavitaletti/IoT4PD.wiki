@@ -7,4 +7,4 @@
 * [Internet on a thing](Arduino.md)
 * [Very basic stats and machine learning](Ml.md)
 * [Beyond Client Server... the Publish Subscribe Paradigm](Ps.md)
-* [Code and Resources](./code/README.md)
+* [Code and Resources](/code/README.md)
