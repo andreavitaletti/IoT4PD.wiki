@@ -7,4 +7,5 @@
 * [Internet on a thing](Arduino.md)
 * [Very basic stats and machine learning](Ml.md)
 * [Beyond Client Server... the Publish Subscribe Paradigm](Ps.md)
+* [The exam](Exam.md)
 * [Code and Resources](https://github.com/andreavitaletti/IoT4PD)
