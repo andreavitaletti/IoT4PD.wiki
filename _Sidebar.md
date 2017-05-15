@@ -1,7 +1,7 @@
 # Table of contents
 * [Introduction](introduction.md)
 * [Internet](Internet.md)
-* [Client Server and HTTP](cshttp.md)
+* [Client Server and HTTP](CShttp.md)
 * [Node Red](node_red.md)
 * [Web of Things](wot.md)
 * [Internet on a thing](arduino.md)
