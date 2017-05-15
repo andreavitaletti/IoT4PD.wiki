@@ -2,24 +2,24 @@
 
 The Client requests a service offfered by the Server
 
-![](/assets/Internet_arch.jpg) 
+![](./assets/Internet_arch.jpg) 
 
 In many cases, the client wants to access a resource (e.g. a Web Page) o the server. To access such resource it has to identify the server (e.g. www.uniroma1.it) and the resource (e.g. /index.php)
 
 
 ## Protocol
 
-![](/assets/protocol.png) 
+![](./assets/protocol.png) 
 
 
 
 ## HTTP Protocol
 
-![](/assets/http.png) 
+![](./assets/http.png) 
 
 ### HTTP Request
 
-![](/assets/HTTPrequest.jpg) 
+![](./assets/HTTPrequest.jpg) 
 
 Main methods are
 * GET
@@ -31,7 +31,7 @@ Main methods are
 
 ### HTTP Response
 
-![](/assets/HTTPresponse.jpg) 
+![](./assets/HTTPresponse.jpg) 
 
 ### Exercise
 
@@ -39,8 +39,8 @@ Main methods are
 2. Click with the right button an choose inspect
 3. Look the Network TAB
 
-![](/assets/exercise1.png) 
+![](./assets/exercise1.png) 
 
 # REST and CRUD
 
-![](/assets/REST_CRUD.png) 
+![](./assets/REST_CRUD.png) 
