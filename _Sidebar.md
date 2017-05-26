@@ -5,6 +5,7 @@
 * [Node Red](Node_red.md)
 * [Web of Things](Wot.md)
 * [Internet on a thing](Arduino.md)
+* [A convenient way to manage data: JSON](Json.md)
 * [Very basic stats and machine learning](Ml.md)
 * [Beyond Client Server... the Publish Subscribe Paradigm](Ps.md)
 * [The exam](Exam.md)
