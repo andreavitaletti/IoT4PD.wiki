@@ -47,6 +47,13 @@ The message flows over the link (wire) connecting the inject blue node with the 
 ![Smart Object](./assets/NR_POST_PARAM.png  "Basic Node Red Flow")
 ![Smart Object](./assets/NR_POST_PARAM_RESULT.png  "Basic Node Red Flow")
 
+## A simple tool to install nodes
+
+![Smart Object](./assets/install_node.png  "Basic Node Red Flow")
+
+
+![Smart Object](./assets/install_node1.png  "Basic Node Red Flow")
+
 ## Install [node-red-dashboard](http://flows.nodered.org/node/node-red-dashboard)
 
 From the terminal 
