@@ -49,10 +49,10 @@ The message flows over the link (wire) connecting the inject blue node with the 
 
 ## A simple tool to install nodes
 
-![Smart Object](./assets/install_node.png  "Basic Node Red Flow")
+![Install](./assets/install_node.png  "Install")
 
 
-![Smart Object](./assets/install_node1.png  "Basic Node Red Flow")
+![Install 1](./assets/install_node_1.png  "Install 1")
 
 ## Install [node-red-dashboard](http://flows.nodered.org/node/node-red-dashboard)
 
