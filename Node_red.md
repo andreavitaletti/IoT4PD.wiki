@@ -4,8 +4,23 @@ Node Red is the tool we will use to experiment with the IoT.
 
 [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/f5o4tIz2Zzc/0.jpg)](https://www.youtube.com/watch?v=f5o4tIz2Zzc)
 
-[Here](./code/README.md) there are the instruction to install Node red on a Virtual Machine
 
+## How to install node red
+
+### Docker (preferable)
+
+The most convenient and preferable way is a docker installation. First of all you have to [install docker](https://docs.docker.com/install/) in your platform. Notice that the CE is perfect for our purposes. In particular follow [these instructions](https://docs.docker.com/docker-for-mac/install/) if you have a MAC or [these](https://docs.docker.com/docker-for-windows/install/) if you have a Windows machine. If you have Linux you should have no problem at all. 
+
+Then install node red on docker following [these instructions](https://hub.docker.com/r/nodered/node-red-docker/)
+
+### Virtualbox
+
+
+[Here](virtualbox.md) there are the instruction to install Node red on a Virtual Machine
+
+### Native Installation
+
+Alternatively you can make a native installation following [these instructions](https://nodered.org/docs/getting-started/installation)
 
 ## In its essence
 
