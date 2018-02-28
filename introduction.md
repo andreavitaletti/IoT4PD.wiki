@@ -2,6 +2,10 @@
 
 [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/wL34vK-On3o/0.jpg)](https://www.youtube.com/watch?v=wL34vK-On3o)
 
+# [IoT in a single picture]
+
+![](./assets/Iot1slide.jpg) 
+
 # [How it works](https://youtu.be/uEsKZGOxNKw)
 
 [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/uEsKZGOxNKw/0.jpg)](https://www.youtube.com/watch?v=uEsKZGOxNKw)

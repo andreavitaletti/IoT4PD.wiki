@@ -12,8 +12,8 @@ Go into the File, Preferences tab and select Network:
 * click the button with the +
 * vboxnet0 appears. Configure the network parameters as in the following pictures
 
-![](../assets/vbox1.png)
-![](../assets/vbox2.png)
+![](./assets/vbox1.png)
+![](./assets/vbox2.png)
 
 Now it is time to install the virtual hard disk image
 

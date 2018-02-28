@@ -8,7 +8,7 @@
 5. use an existing virtual hard disk file and select the file you have downloaded at step 0 named iot4pdserver32.vdi
 6. Add a network interface as in the picture below
 
-![](../assets/vbox3.png)
+![](./assets/vbox3.png)
 
 
 Click on the new created machine and go into the terminal console
@@ -16,15 +16,15 @@ Click on the new created machine and go into the terminal console
 * access with username iot4pdserver32 and pwd iot4pdserver32
 * check the address of the server with ```ifconfig -a```
 
-![](../assets/wired32.png)
+![](./assets/wired32.png)
 
 * Notice that the interface enp0s8 did not start properly ... this is a weired behaviour of 32 bit, but do not worry
 * in the console digit ```sudo dhclient enp0s8``` ... the password is as usual iot4pdserver32
 * After a while, when the prompt is again available digit ```ifconfig -a```. You should get something similar to the picture below
 
 
-![](../assets/wired32_sol.png)
+![](./assets/wired32_sol.png)
 
 * start node-red writing node-red on the terminal console 
 
-![](../assets/vbox6.png)
+![](./assets/vbox6.png)
