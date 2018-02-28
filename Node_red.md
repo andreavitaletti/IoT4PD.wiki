@@ -16,7 +16,7 @@ Then install node red on docker following [these instructions](https://hub.docke
 ### Virtualbox
 
 
-[Here](virtualbox.md) there are the instruction to install Node red on a Virtual Machine
+[Here](virtualbox) there are the instruction to install Node red on a Virtual Machine
 
 ### Native Installation
 

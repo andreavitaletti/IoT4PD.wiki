@@ -17,8 +17,8 @@ Go into the File, Preferences tab and select Network:
 
 Now it is time to install the virtual hard disk image
 
-* [32 bit version](32bit.md)
-* [64 bit version](64bit.md)
+* [32 bit version](32bit)
+* [64 bit version](64bit)
 
 
 
