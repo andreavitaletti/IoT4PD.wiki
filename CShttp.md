@@ -1,10 +1,10 @@
 # Client Server and HTTP
 
-The Client requests a service offfered by the Server
+In a Client Server architecture, the Client requests a service offered by the Server.
 
 ![](./assets/Internet_arch.jpg) 
 
-In many cases, the client wants to access a resource (e.g. a Web Page) o the server. To access such resource it has to identify the server (e.g. www.uniroma1.it) and the resource (e.g. /index.php)
+In many cases, the client wants to get a resource (e.g. a Web Page) on the server. To access such resource, it has to specify the URL of that resource.
 
 
 ## Protocol
@@ -43,4 +43,8 @@ Main methods are
 
 # REST and CRUD
 
-![](./assets/REST_CRUD.png) 
+Good, now that you know how to access a resource over the Web is time to use this in order to **C**reate new resources or **R**ead, **U**pdate or **D**elete existing ones (i.e. CRUD). To this purpose, you can use the HTTP methods in accordance with the RESTful style. You have simply to associate to each HTTP method on a given resource a specific semantic as outlined below. 
+
+![](./assets/crud.jpg) 
+
+![](./assets/rest1.png) 
