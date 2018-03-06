@@ -9,29 +9,29 @@ In many cases, the client wants to get a resource (e.g. a Web Page) on the serve
 
 ## Protocol
 
+A protocol is a controlled sequence of messages that is exchanged between two or more systems to accomplish a given task. 
+
 ![](./assets/protocol.png) 
 
-
+Protocol specifications define this sequence together with the format or layout of the messages that are exchanged
 
 ## HTTP Protocol
 
 ![](./assets/http.png) 
 
-### HTTP Request
 
-![](./assets/HTTPrequest.jpg) 
+HTTP is a client/server protocol. The client makes a request, characterized by a method, as depicted in the following figures.
 
-Main methods are
-* GET
-* POST
-* PUT 
-* DELETE
+![](./assets/http_request.png)
 
-[GET vs. POST](https://www.w3schools.com/tags/ref_httpmethods.asp)
+![](./assets/http_methods.jpg)
 
-### HTTP Response
+The server responds to the request specifying the nature of the response with a status code.
 
-![](./assets/HTTPresponse.jpg) 
+![](./assets/http_response.png) 
+
+![](./assets/http_status_code.jpg)
+
 
 ### Exercise
 
