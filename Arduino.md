@@ -186,8 +186,8 @@ A convenient way to interact via MQTT with the NodeMCU is to exploit the [test.m
 // #########################################################
 // 					INIZIO DA MODIFICARE
 // #########################################################
-const char* ssid = "AndreaAP";
-const char* password = "pagepage";
+const char* ssid = "*******";
+const char* password = "*******";
 // #########################################################
 // 					FINE DA MODIFICARE
 // #########################################################
