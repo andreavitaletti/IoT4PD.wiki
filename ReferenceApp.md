@@ -1,4 +1,99 @@
+
 # A Reference Application
+
+In this section we will consider a reference application with the following specifications:
+
+## Specification
+
+
+**thing layer specification** There is a thing with a temperature sensor. This sensor can produce a number between 0 an 1024. The thing is also equipped with a switch actuator, namely an actuator that can assume two possible values: on and off.  
+
+**service layer specification** If the temperature of the sensor is above a give threshold (e.g. 500) then switch on the switch otherwise switch it off. The service layer should be accessible via a UI 
+
+## STEP1: identify the URLs and HTTP methods
+
+* sensor URL
+* actuator URL
+* service UI URL
+* service URL
+
+| URL       	| VALUE         | METHOD  |
+| ------------- |---------------|---------|
+| sensor URL    | t1/temperature 	| GET |
+| actuator URL  | t1/switch      	| GET with paramert value=ON or value= OFF |
+| service URL 	| t1/tempservice  | GET |
+| service UI URL| t1/UI     		| GET |
+
+## STEP2: Implementing the thing
+
+![](./assets/t1.png) 
+
+### implementing the temperature sensor
+
+The function **rnd temperature** generates a random value between 0 and 1024 as follows:
+
+```js
+msg.payload=Math.round(1024*Math.random());
+return msg;
+```
+
+### implementing the switch actuator
+
+The function **Get the content of the parameter value** gets the content of the parameter value passed in the URL
+
+```js
+a = msg.req.query.value;
+if (a=='ON') 
+    msg.payload='ON';
+else
+    msg.payload='OFF';
+return msg;
+```
+
+### testing the temperature sensor
+
+If now we access the URL of the temperature sensor, http://localhost:1880/t1/temperature, we get a random value
+
+### testing the switch actuator
+
+If now we access the URL of the switch actuator, passing the parameter value=ON or value=OFF, namely http://localhost:1880/t1/switch?valu=ON or http://localhost:1880/t1/switch?valu=OFF, we get back respectively the values ON and OFF
+
+## STEP2: Implementing the server
+
+
+### getting the data from the temperature sensor
+
+![](./assets/servert1_1.png) 
+
+First of all we implement the resource to access the service with an **http in** block. Once we access this resource at the address http://localhost:1880/tempservice the message reaches the block **http request** named **GET request to the temperature** that indeed make a get to the URL of the temperature sensor that provides back a random number.
+
+If instead I access the service at the address http://localhost:1880/ui and select the tab **temp service** I access the UI interface for the service.
+
+![](./assets/servert1ui_1.png) 
+
+When I click the button, I trigger the **http request** named **GET request to the temperature** as before, but in this case the result is shown in the UI 
+
+### implementing the logic
+
+In this particular case, the logic is extremely simple. We can use a **switch block**, that depending on the value of the temperature will send the message on flow 1 (temperature < 500) or flow 2 (otherwise). These messages can be see in the debug tab for the sake of debugging
+
+![](./assets/servert1_2.png) 
+
+![](./assets/servert1_3.png) 
+
+### controlling the switch
+
+We are now ready to remove the debug blocks and connect flow 1 to a an **http request** that switch on the switch calling a GET to the URL http://localhost:1880/t1/switch?valu=ON and flow 2  to a an **http request** that switch on the switch calling a GET to the URL http://localhost:1880/t1/switch?valu=OFF
+
+![](./assets/servert1_4.png) 
+
+Finally the result is shown in the UI in a text block named status 
+
+![](./assets/servert1_5.png) 
+![](./assets/servert1_6.png) 
+
+
+# Another example
 
 ## Specification
 An environment is equipped with two things. 
