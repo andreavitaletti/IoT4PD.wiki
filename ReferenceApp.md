@@ -1,7 +1,7 @@
 # A Reference Application
 
 ## Specification
-An environment is equipped with three things. 
+An environment is equipped with two things. 
 
 * thingA provides temperature and humidity sensors
 * thingBB provides temperature and humidity sensors, a switch capable to control electronic equipments, and a sensor that returns the status of the switch (ie. ON/OFF)
