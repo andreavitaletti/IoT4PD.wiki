@@ -7,6 +7,126 @@ Unfortunatelly [Arduino UNO](https://www.arduino.cc/) is not equipped with WiFi.
 
 [How to set-up NodeMCU on Arduino IDE ](https://www.instructables.com/id/Quick-Start-to-Nodemcu-ESP8266-on-Arduino-IDE/) 
 
+## Recall Reference Application: how to turn t1 into a real device
+
+![](./assets/t1.png)
+
+
+
+```c
+#include <ESP8266WiFi.h>
+ 
+const char* ssid = "*****";
+const char* password = "*****";
+
+const int AnalogIn  = A0;
+
+int readingIn = 0;
+
+ 
+int ledPin = 16; // GPIO16 D0 see 
+WiFiServer server(80);
+ 
+void setup() {
+  Serial.begin(9600);
+  delay(10);
+ 
+  pinMode(ledPin, OUTPUT);
+  digitalWrite(ledPin, LOW);
+ 
+  // Connect to WiFi network
+  Serial.println();
+  Serial.println();
+  Serial.print("Connecting to ");
+  Serial.println(ssid);
+
+  WiFi.begin(ssid, password);
+ 
+  while (WiFi.status() != WL_CONNECTED) {
+    delay(500);
+    Serial.print(".");
+  }
+  Serial.println("");
+  Serial.println("WiFi connected");
+ 
+  // Start the server
+  server.begin();
+  Serial.println("Server started");
+ 
+  // Print the IP address
+  Serial.print("Use this URL to connect: ");
+  Serial.print("http://");
+  Serial.print(WiFi.localIP());
+  Serial.println("/");
+
+}
+ 
+void loop() {
+
+
+  // Check if a client has connected
+  WiFiClient client = server.available();
+  if (!client) {
+    return;
+  }
+ 
+  // Wait until the client sends some data
+  Serial.println("new client");
+  while(!client.available()){
+    delay(1);
+  }
+ 
+  // Read the first line of the request
+  String request = client.readStringUntil('\r');
+  Serial.println(request);.
+  client.flush();
+ 
+  // Match the request
+ 
+  int value = LOW;
+  int led_status = 0;
+  if (request.indexOf("/switch/?value=ON") != -1)  {
+    digitalWrite(ledPin, HIGH);
+    Serial.println("Led HIGH");
+    led_status = 1;
+    value = HIGH;
+  }
+  if (request.indexOf("/switch/?value=OFF") != -1)  {
+    digitalWrite(ledPin, LOW);
+    Serial.println("Led LOW");
+    value = LOW;
+    led_status = 1;
+  }
+
+  if (request.indexOf("/temperature") != -1)  {
+    readingIn = analogRead(AnalogIn);
+    Serial.println(readingIn);
+  }
+
+  
+// Set ledPin according to the request
+//digitalWrite(ledPin, value);
+ 
+  // Return the response
+  client.println("HTTP/1.1 200 OK");
+  client.println("Content-Type: text/html");
+  client.println(""); //  do not forget this one
+  if (value==HIGH && led_status==1)
+    client.println("ON");
+  if (value==LOW && led_status==1)
+    client.println("OFF");
+  if (led_status == 0)
+    client.println(readingIn);
+  
+  delay(1);
+  Serial.println("Client disonnected");
+  Serial.println("");
+  
+}
+```
+
+another example in which the Arduino code implements a tiny server
+
 ```c
 #include <ESP8266WiFi.h>
  
@@ -130,7 +250,8 @@ void loop() {
 
 ## Interacting with node-red
 
-A convenient way to make your arduino device interacting with node-red is the follwing
+### Using Virtualbox
+A convenient way to make your arduino device interacting with node-red is the following
 
 1) Acitvate tetering on your mobile
 2) Shut down the virtual machine
@@ -139,6 +260,15 @@ A convenient way to make your arduino device interacting with node-red is the fo
 5) check the interface with ifconfig
 6) start node-red
 7) Connect from your mobile phone or PC in tetering
+
+### Using Docker or a local installation
+A convenient way to make your arduino device interacting with node-red is the following
+
+1) Acitvate tetering on your mobile
+2) Connect your  PC in tetering
+3) Check the IP address of your PC
+4) ....
+
 
 # Using MQTT
 

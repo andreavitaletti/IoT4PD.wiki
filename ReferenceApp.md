@@ -56,7 +56,7 @@ If now we access the URL of the temperature sensor, http://localhost:1880/t1/tem
 
 ### testing the switch actuator
 
-If now we access the URL of the switch actuator, passing the parameter value=ON or value=OFF, namely http://localhost:1880/t1/switch?valu=ON or http://localhost:1880/t1/switch?valu=OFF, we get back respectively the values ON and OFF
+If now we access the URL of the switch actuator, passing the parameter value=ON or value=OFF, namely http://localhost:1880/t1/switch?value=ON or http://localhost:1880/t1/switch?value=OFF, we get back respectively the values ON and OFF
 
 ## STEP2: Implementing the server
 

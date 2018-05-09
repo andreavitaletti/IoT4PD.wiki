@@ -10,5 +10,5 @@
 * [A convenient way to manage data: JSON](Json)
 * [Very basic stats and machine learning](Ml)
 * [Beyond Client Server... the Publish Subscribe Paradigm](Ps)
-* [The exam](Exam)
+* [The project](Exam)
 * [Code and Resources](https://github.com/andreavitaletti/IoT4PD)
