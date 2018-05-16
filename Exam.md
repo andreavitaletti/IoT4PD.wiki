@@ -19,7 +19,7 @@ In order to pass the exam on IoT they have to:
 
 ## 2018
 
-In 2018 students are developing a project on temporary communities.
+In 2018 students are developing a project on temporary urban communities.
 
 I think the following picture should clarify how IoT can help 
 
@@ -31,3 +31,18 @@ To effectively exploit the IoT you should answer the following questions:
 2. What should I measure to understand/monitor the problem? 
 3. What actions, as part of my solution, should I perform to create awareness in the community and possibly address the  problem?
 4. What should I measure to asses whether the proposed solution changed the community and/or solved the problem?. In other words, what metrics and what values of such metrics allow me to consider my solution successfully?
+
+### An example: the treasure hunt
+
+Assume we have a temporary community that meets occasionally for a treasure hunt the city http://www.thecityhunt.com/cities-to-hunt/team-building-milan/
+
+1. The members of the community are not visiting some places
+2. I should monitor the presence of the members in a given place (e.g. GPS pr BLE)
+3. To create awareness of the "relevance" of the "unexplored" places we could give hints. As an example, big arrows, the size of which is proportional to the relevance, will pop up in some places of the city *(my fantastic product... recall I'm not a product designer :-)* suggesting the directions towards the places to explore  
+![](./assets/before01.png)
+4. The same technology used in 2 can give you indication on the attendance of the places in view of the action performed in 3. As an example you can show an heat map before and after. See http://www1.heatmapper.ca/geocoordinate/
+![](./assets/before.png)
+
+BTW ... big arrows are available ;-)
+
+[![https://www.lookourway.com/custom-giant-arrow-inflatable/](./assets/arrows.jpg)](https://www.lookourway.com/custom-giant-arrow-inflatable/)
