@@ -15,25 +15,25 @@ Unfortunatelly [Arduino UNO](https://www.arduino.cc/) is not equipped with WiFi.
 
 ```c
 #include <ESP8266WiFi.h>
- 
-const char* ssid = "*****";
-const char* password = "*****";
+
+const char* ssid = "*********";
+const char* password = "*********";
 
 const int AnalogIn  = A0;
 
 int readingIn = 0;
 
- 
+
 int ledPin = 16; // GPIO16 D0 see 
 WiFiServer server(80);
- 
+
 void setup() {
   Serial.begin(9600);
   delay(10);
- 
+
   pinMode(ledPin, OUTPUT);
   digitalWrite(ledPin, LOW);
- 
+
   // Connect to WiFi network
   Serial.println();
   Serial.println();
@@ -41,18 +41,18 @@ void setup() {
   Serial.println(ssid);
 
   WiFi.begin(ssid, password);
- 
+
   while (WiFi.status() != WL_CONNECTED) {
     delay(500);
     Serial.print(".");
   }
   Serial.println("");
   Serial.println("WiFi connected");
- 
+
   // Start the server
   server.begin();
   Serial.println("Server started");
- 
+
   // Print the IP address
   Serial.print("Use this URL to connect: ");
   Serial.print("http://");
@@ -60,7 +60,7 @@ void setup() {
   Serial.println("/");
 
 }
- 
+
 void loop() {
 
 
@@ -69,62 +69,61 @@ void loop() {
   if (!client) {
     return;
   }
- 
+
   // Wait until the client sends some data
   Serial.println("new client");
   while(!client.available()){
     delay(1);
   }
- 
+
   // Read the first line of the request
   String request = client.readStringUntil('\r');
-  Serial.println(request);.
+  Serial.println(request);
   client.flush();
- 
+
   // Match the request
- 
+
   int value = LOW;
   int led_status = 0;
-  if (request.indexOf("/switch/?value=ON") != -1)  {
+  
+  if (request.indexOf("/switch/?value=OFF") != -1)  {
     digitalWrite(ledPin, HIGH);
-    Serial.println("Led HIGH");
+    Serial.println("OFF: Led HIGH");
     led_status = 1;
     value = HIGH;
   }
-  if (request.indexOf("/switch/?value=OFF") != -1)  {
+  if (request.indexOf("/switch/?value=ON") != -1)  {
     digitalWrite(ledPin, LOW);
-    Serial.println("Led LOW");
+    Serial.println("ON: Led LOW");
     value = LOW;
     led_status = 1;
   }
 
   if (request.indexOf("/temperature") != -1)  {
-    readingIn = analogRead(AnalogIn);
+    //readingIn = analogRead(AnalogIn);
+    readingIn = random(1024);
     Serial.println(readingIn);
   }
 
-  
-// Set ledPin according to the request
-//digitalWrite(ledPin, value);
- 
+
   // Return the response
   client.println("HTTP/1.1 200 OK");
   client.println("Content-Type: text/html");
   client.println(""); //  do not forget this one
   if (value==HIGH && led_status==1)
-    client.println("ON");
-  if (value==LOW && led_status==1)
     client.println("OFF");
+  if (value==LOW && led_status==1)
+    client.println("ON");
   if (led_status == 0)
     client.println(readingIn);
-  
+
   delay(1);
   Serial.println("Client disonnected");
   Serial.println("");
-  
+
 }
 ```
-
+<!--
 another example in which the Arduino code implements a tiny server
 
 ```c
@@ -247,9 +246,21 @@ void loop() {
   
 }
 ```
-
+-->
 ## Interacting with node-red
 
+1. The first and most convenient thing you have to do is to activate a WiFi tethering on your mobile phone.
+2. Set up the SSID (i.e. the name) and the password in the above Arduino code
+3. Upload the code with the Arduino IDE
+4. Open a Serial Monitor in Arduino IDE
+5. Press the reset button on nodeMCU
+6. you should get something similar to the picture below, in which the URL to connect to the thing is http://192.168.43.206/
+![](./assets/serialmon.png) 
+7. Connect your PC to the same network defined in 2
+8. Now you can access the thing sensor at http://192.168.43.206/temperature and the actuator at http://192.168.43.206/switch/?value=ON or http://192.168.43.206/switch/?value=OFF
+9. Finally use such URL in node-red
+
+<!--
 ### Using Virtualbox
 A convenient way to make your arduino device interacting with node-red is the following
 
@@ -268,7 +279,7 @@ A convenient way to make your arduino device interacting with node-red is the fo
 2) Connect your  PC in tetering
 3) Check the IP address of your PC
 4) ....
-
+-->
 
 # Using MQTT
 
