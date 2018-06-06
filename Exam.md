@@ -46,3 +46,11 @@ Assume we have a temporary community that meets occasionally for a treasure hunt
 BTW ... big arrows are available ;-)
 
 [![https://www.lookourway.com/custom-giant-arrow-inflatable/](./assets/arrows.jpg)](https://www.lookourway.com/custom-giant-arrow-inflatable/)
+
+## Deliverables and exam
+
+1. One minute video on the role of the IoT in you project, namely answer to the above four questions
+2. A node-red simulating your solution, i.e. the things, the server, any other service you will possibly exploit
+3. One of the simulated thing in step 2 must be implemented on a real device of your choice. Note that the communication link must be simulated as well, it is not a smart-object, it is an IoT device!
+
+During the exam I might ask clarification on the   tech components of your project and on any of the concept we see in the lectures.
