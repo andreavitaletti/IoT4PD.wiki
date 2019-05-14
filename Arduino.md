@@ -1,7 +1,8 @@
 # Internet on a Thing
 
-Unfortunatelly [Arduino UNO](https://www.arduino.cc/) is not equipped with WiFi. You have either to buy a suitable shield or you can use the [nodeMCU](http://www.nodemcu.com/index_en.html) 
->The Development Kit based on ESP8266, integates GPIO, PWM, IIC, 1-Wire and ADC all in one board. 
+Unfortunatelly [Arduino UNO](https://www.arduino.cc/) is not equipped with WiFi. You have either to buy a suitable shield or you can use the [nodeMCU](http://www.nodemcu.com/index_en.html). Among the possible nodemcu version we will use the ESP8266 NodeMCU **Amica** V2 Modulo ESP-12E WiFi Development Board for example available [here](https://www.amazon.it/AZDelivery-NodeMCU-esp8266-esp-12e-gratuito/dp/B06Y1LZLLY/ref=sr_1_1_sspa?__mk_it_IT=%C3%85M%C3%85%C5%BD%C3%95%C3%91&keywords=nodemcu+amica&qid=1557819030&s=gateway&sr=8-1-spons&psc=1). Please note that the same module is available on many online sites, select the most convenient one. 
+
+>The Development Kit based on ESP8266, integrates GPIO, PWM, IIC, 1-Wire and ADC all in one board. 
 
 ![](./assets/nodemcu_pins.png) 
 
