@@ -1,5 +1,16 @@
 # [What is the IoT](https://youtu.be/wL34vK-On3o)
 
+The IoT is an ecosystem of interconnected things that cooperate to perform a task that a single component of the ecosystem is unable to perform alone or can only do worse  
+
+A product is part of the IoT if it is a cooperating thing in the IoT ecosystem. 
+
+Example of tasks are: prove a theory, build a model, change a process
+
+To build a model or prove a theory you need to collect data from a multitude of things in order to 
+have a statistical significant proof/model. A single thing would not suffice!
+
+To change a process you usually need the coordinated action of a multitude of things. You cannot reduce the traffic/pollution in an area if only a single thing will act properly 
+
 [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/wL34vK-On3o/0.jpg)](https://www.youtube.com/watch?v=wL34vK-On3o)
 
 # IoT in a single picture
