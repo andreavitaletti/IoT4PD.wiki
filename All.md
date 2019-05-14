@@ -12,6 +12,7 @@ Unfortunatelly [Arduino UNO](https://www.arduino.cc/) is not equipped with WiFi.
 ![](./assets/ALL_GET_POST.png)
 ![](./assets/AGET.png)
 ![](./assets/APOST.png)
+![](./assets/proto1.jpg)
 
 
 ```c
