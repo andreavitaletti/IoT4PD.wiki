@@ -11,7 +11,7 @@ Unfortunatelly [Arduino UNO](https://www.arduino.cc/) is not equipped with WiFi.
 ## Recall Reference Application: how to turn t1 into a real device
 
 ![](./assets/AGET.png)
-![](./assets/POST.png)
+![](./assets/APOST.png)
 
 
 ```c
