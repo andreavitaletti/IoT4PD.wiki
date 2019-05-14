@@ -8,8 +8,8 @@ Unfortunatelly [Arduino UNO](https://www.arduino.cc/) is not equipped with WiFi.
 
 [How to set-up NodeMCU on Arduino IDE ](https://www.instructables.com/id/Quick-Start-to-Nodemcu-ESP8266-on-Arduino-IDE/) 
 
-## Recall Reference Application: how to turn t1 into a real device
 
+![](./assets/ALL_GET_POST.png)
 ![](./assets/AGET.png)
 ![](./assets/APOST.png)
 
